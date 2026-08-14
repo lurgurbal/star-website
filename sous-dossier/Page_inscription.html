@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="../Style/The_Utilmate_Style.css">
+    <link rel="icon" href="../Images/Herta space sation(black).png" type="image/png">
+    <title>Inscription</title>
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div>
+                <img class="logo-vaisseaux" src="../Images/Astral Sation.png" alt="logo-vaisseaux"/>
+            </div>
+            <ul class="nav-links">
+                <li><a href="../index.html">Accueil</a></li>
+                <li><a href="./Page_actualité.html">Actualité</a></li>
+                <li><a href="./Page_Presentation.html">Présentation</a></li>
+                <li><a href="./Page_exploration.html">Exploration</a></li>
+                <li><a href="./Page_Contrat.html">Contrat</a></li>
+                <li><a href="./Page_feedback.html">Feedback</a></li>
+                <li><a href="./Page_Connexion.html" class="Connection">Connexion</a></li>
+                <li><a href="../sous-dossier/Page_custom.html" class="Connection"><img class="account" src="../Images/account.png" alt="Compte"/></a></li>
+            </ul>
+        </nav>
+    </header>
+    <div class="Ensemble-Inscription">
+        <section class="inscription-section">
+            <div class="form-container">
+                <h1 class="font-inscription">Rejoignez-nous dans cette exploration interstellaire et laissez-vous surprendre par l’inconnu !</h1>
+                <form  id="membreForm" method="post" action="connexion_membres.php">
+                    <div class="Inscription-box">
+                        <input type="email" id="email" name="email" placeholder="Adresse e-mail" required>
+                        <div class="verification-box">
+                            <input type="telephone" id="phone" name="phone" placeholder="Numéro de Telephone" required>
+                        </div>
+                        <input type="password" id="password" name="password" placeholder="Mot de passe" required>
+                        <div class="checkbox-container">
+                            <label><input type="checkbox" required> J'ai lu et accepté <a href="#">l'Accord utilisateur</a> et <a href="#">la Politique de confidentialité</a>.</label>
+                            <label><input type="checkbox"> J'accepte de recevoir des messages promotionnels (Facultatif)</label>
+                        </div>
+                        <a href="../sous-dossier/connexion_membres.php"><button type="submit" class="submit-button">S'inscrire</button></a>
+                    </div>
+                </form>
+                <p>Vous avez déjà un compte ? <a href="./Page_Connexion.html">Connexion</a></p>
+                <div class="social-login">
+                    <span>Plus d'options de connexion</span>
+                    <div class="social-icons">
+                        <img src="../Images/icons8-google-64.png" alt="Google">
+                        <img src="../Images/icons8-apple-64.png" alt="Apple">
+                        <img src="../Images/icons8-facebook-64.png" alt="Facebook">
+                        <img src="../Images/icons8-x-64.png" alt="Twitter">
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+    
+    <footer>
+        <p>&copy; 2024 Astral Sation. Tous droits réservés.</p>
+    </footer>
+    <div class="video-background">
+        <video autoplay muted loop>
+          <source src="../Video/purple-infinity-galaxy-moewalls-com.mp4" type="video/mp4">
+        </video>
+</body>
+</html>

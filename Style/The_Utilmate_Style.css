@@ -1,0 +1,1025 @@
+/* Corps de la page */
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans';
+  background-color: #0d0d0d;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background: url("../Images/ciel bleu.jpg") no-repeat center / cover;
+  overflow: hidden; 
+  position: relative;
+}
+/* Conteneur de la vidéo en arrière-plan */
+.video-background {
+position: absolute;
+position: fixed;
+top: 0; /* Déplace l'élément de 0 pixels vers le bas */
+left: 0;/* Déplace l'élément de 0 pixels vers le gauche */
+width: 100%;
+height: 100%;
+z-index: -1; /* S'assure que la vidéo soit derrière le contenu */
+background: url("/dossier parent/Video/purple-infinity-galaxy-moewalls-com.mp4") no-repeat center center;
+background-size: cover; /* S'assure que la vidéo couvre toute la page */
+background-attachment: fixed; /* La vidéo ne défile pas avec le contenu */
+overflow: hidden; 
+}
+/* Vidéo en fond */
+.video-background video {
+object-fit: cover; /* La vidéo couvre toute la page sans se déformer */
+width: 100%;
+height: 100%;
+position: absolute; /* Positionne l'élément par rapport à son conteneur parent */
+top: 0;
+left: 0;
+}
+
+/* Barre de navigation */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 20px;
+  background-color: #000;
+  position: fixed;    /* Rendre la navbar fixe */
+  top: 0;             /* La positionne en haut */
+  left: 0;            /* Assure qu'elle commence à gauche */
+  right: 0;           /* S'étend sur toute la largeur */
+  z-index: 1000;      /* S'assure que la navbar est au-dessus du contenu */
+  height: 60px;       /* Définit une hauteur pour la navbar */
+}
+
+header {   
+  width: 100%;
+  height: auto;
+  background-color: #000;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: fixed;
+  top: 0; 
+  left: 0;
+  z-index: 1000; 
+}
+
+/* Logo */
+.logo-vaisseaux {
+  width: 100px;
+  height: 82px;
+  object-fit: contain;
+}
+
+/* Liens de navigation */
+.nav-links {
+  list-style: none;
+  display: flex;
+
+  gap: 40px;
+  flex: 1; 
+}
+
+/* Style des liens */
+.nav-links a {
+  text-decoration: none;
+  color: white;
+  font-size: 30px; 
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans';
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #4b8bff;
+}
+
+.account {
+  width: 35px;
+  height: 35px;
+  gap: 10px;
+}
+
+/*Page contact*/
+
+.a_propos-section {
+  background-image: url('Images/background-image.jpg'); /* Image de fond étoilée */
+  background-size: cover;
+  background-position: center;
+  padding: 50px 20px;
+  text-align: center;
+  color: white;
+  margin-top: auto auto;
+}
+.a_propos-section h2 {
+  background-color: #000;
+  color: #fff;
+  display: inline-block;
+  padding: 10px 20px;
+  font-size: 32px; 
+  font-family: 'Arial', sans-serif;
+  margin-bottom: 20px;
+  border-radius: 5px;
+  margin-top: 80px;
+}
+
+.a_propos-content {
+  background-color: #000;
+  opacity: 0.8; /* Transparence pour l'effet sombre */
+  padding: 20px;
+  border-radius: 5px;
+  max-width: 700px;
+  margin: 0 auto; /* Centrage du texte */
+  font-size: 20px;
+  line-height: 1.6; /* Reste en unité relative */
+  font-family: 'Arial', sans-serif;
+}
+
+.a_propos-content p {
+  margin: 0;
+  margin-bottom: 10px;
+}
+
+.a_propos-content p {
+  margin-bottom: 0;
+}
+/*Page actualité*/
+/* Section Actualité */
+.Actualité-section {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.Actualité-section h2 {
+  font-size: 36px;
+  margin-bottom: 20px;
+  margin-top: 110px;
+  color: #f8d210;
+}
+
+.carte-actualite h3 {
+  font-size: 24px; /* Taille de police plus grande pour le titre */
+  color: #f8d210; /* Couleur*/
+  margin: 10px 0; /* Marges autour du titre */
+}
+
+.cartes-actualites {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.carte-actualite {
+  background-color: #000000;
+  border-radius: 12px;
+  padding: 15px;
+  width: 300px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  text-align: center;
+  border: 2px solid rgb(28, 21, 41); /* Bordure colorée */
+  margin-top: 50px;
+}
+
+.carte-actualite:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.5);
+}
+
+.carte-actualite img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.carte-actualite p {
+  font-size: 16px;
+  margin-top: 10px;
+  color: #e6e6e6;
+}
+/*Page presentation*/
+/* Section Présentation */
+.presentation-section {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 50px;
+  gap: 100px; /* Espace entre l'image et le texte */
+  color: white;
+  margin-top: 200px;
+}
+
+/* Image de Herta */
+.Herta {
+  width: 300px; /* Largeur de l'image */
+  height: auto;
+  border-radius: 10px;
+}
+
+/* Contenu de texte */
+.text-content {
+  background-color: rgba(0, 0, 0, 0.7);
+  padding: 20px;
+  border-radius: 10px;
+  max-width: 400px;
+}
+
+.text-content h2 {
+  font-size: 24px;
+  margin-bottom: 15px;
+}
+
+.text-content p {
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.button {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: #9370DB;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 20px;
+  transition: background-color 0.3s ease;
+}
+
+.button:hover {
+  background-color: #7A5CA6;
+}
+/*Page Hidden*/
+/* Section du vaisseau */
+.section-du-vaissaux {
+  position: relative;
+  flex: 1;
+  background: url("../Images/World_Herta_Space_Station.png") no-repeat center / cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.overlay-connextion {
+  padding: auto;
+  margin: auto;
+  text-align: center;
+  background-color: #000000; 
+  color: #fff; 
+   border-radius: 15px; 
+  font-size: 16px;
+  font-family: 'Arial', sans-serif; 
+
+}
+
+.overlay h1 {
+  font-size: 30px; 
+  margin-bottom: 20px; 
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+}
+
+.button {
+  padding: 15px 30px; 
+  background-color: rgb(174, 1, 174);
+  color: white;
+  text-decoration: none;
+  border-radius: 30px; 
+  font-size: 30px; 
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans';
+  transition: background-color 0.3s;
+}
+
+.button:hover {
+  background-color: purple;
+}
+/*Page inscription*/
+/* Style de la section de inscription */
+.Ensemble-Inscription {
+display: flex;
+justify-content: center;
+align-items: center;
+flex-grow: 1;
+}
+
+.inscription-section {
+  text-align: center;
+  padding: 15px;
+  background-color: rgba(0, 0, 0, 0.8);
+  border-radius: 15px;
+  max-width: 360px;
+  width: 100%;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+  margin-top: 70Px;
+}
+.font-inscription{
+font-size: 20px;
+margin-block-start: 12px;
+margin-block-end: 12px;
+color: #d4af37;
+}
+
+/* Style du texte d'introduction */
+.intro-text {
+  font-size: 30px;
+  margin-bottom: 20px;
+  color: #d4af37;
+}
+
+/* Style des champs de texte */
+.Inscription-box input[type="telephone"],
+.Inscription-box input[type="password"],
+.Inscription-box input[type="email"] {
+  width: 90%;
+  padding: 12px;
+  margin: 8px 0;
+  border: 1px solid #444;
+  border-radius: 6px;
+  background-color: #333;
+  color: #ffffff;
+  font-size: 10px;
+  outline: none;
+}
+
+/* Bouton de vérification */
+.verification-box {
+  display: flex;
+  gap: 5px;
+}
+
+.send-code {
+  padding: 8px;
+  background-color: #ffae42;
+  color: #2c2c2c;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.send-code:hover {
+  background-color: #ff9800;
+}
+
+/* Style du bouton de connexion */
+.inscription-box .inscription-button,
+.submit-button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 15px;
+  background-color: #8c52ff;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.inscription-section .inscription-button:hover,
+.submit-button:hover {
+  background-color: #7239d1;
+}
+
+/* Checkbox */
+.checkbox-container {
+  text-align: left;
+  font-size: 12px;
+  color: #ccc;
+  margin-top: 10px;
+}
+
+.checkbox-container label {
+  display: block;
+  margin-top: 5px;
+}
+
+.checkbox-container a {
+  color: #ffae42;
+  text-decoration: none;
+}
+
+.checkbox-container a:hover {
+  text-decoration: underline;
+}
+
+/* Connexion sociale */
+.social-login {
+  margin-top: 20px;
+  color: #bbb;
+  font-size: 14px;
+}
+
+.social-login span {
+  display: block;
+  margin-bottom: 10px;
+}
+
+.social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.social-icons img {
+  width: 30px;
+  height: 30px;
+  cursor: pointer;
+  filter: brightness(0) invert(1);
+}
+
+.social-icons img:hover {
+  filter: brightness(0.8) invert(1);
+}
+/*Page Connexion*/
+
+.Ensemble-connection {
+display: flex;
+justify-content: center;
+align-items: center;
+flex-grow: 1;
+}
+
+/* Style de la section de connexion */
+.connexion-section {
+text-align: center;
+padding: 20px;
+background-color: rgba(0, 0, 0, 0.8);
+border-radius: 15px;
+max-width: 400px;
+width: 100%;
+box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+margin-top: 80px;
+}
+
+/* Style du texte d'introduction */
+.intro-text {
+  font-size: 1.3em;
+  margin-bottom: 20px;
+  color: #d4af37; /* Couleur dorée pour le texte d'introduction */
+}
+
+/* Style des champs de texte */
+.connexion-box input[type="text"],
+.connexion-box input[type="password"] {
+  width: 90%;
+  padding: 12px;
+  margin: 10px 0;
+  border: 1px solid #444;
+  border-radius: 8px;
+  background-color: #333;
+  color: #ffffff;
+  font-size: 1em;
+  outline: none;
+}
+
+/* Style du bouton de connexion */
+.connexion-box .connexion-button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 15px;
+  background-color: #8c52ff;
+  color: #ffffff;
+  font-size: 1.1em;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.connexion-section .connexion-button:hover {
+  background-color: #7239d1;
+}
+
+
+/* page inscription*/
+.inscription-button {
+width: 100%;
+padding: 12px;
+margin-top: 15px;
+background-color: #ff6b6b; /* Rouge pour distinguer l'inscription */
+color: #ffffff;
+font-size: 1.1em;
+font-weight: bold;
+border: none;
+border-radius: 8px;
+cursor: pointer;
+}
+
+.inscription-button:hover {
+background-color: #e05555;
+}
+
+/* Espacement pour le texte */
+.connexion-box p {
+color: #d4af37;
+margin: 20px 0 10px;
+}
+/*Page exploration*/
+/* Section vidéo */
+.video-section {
+  text-align: center;
+  color: #fff;
+  padding: 20px;
+  margin-top: 200px;
+}
+
+.video-section h2 {
+  font-size: 24px;
+  margin-bottom: 20px;
+  color: #f0e68c;
+}
+
+.video-container {
+  width: 80%;
+  max-width: 600px;
+  height: 300px;
+  margin: 0 auto;
+  background-image: url('../Images/aperçu-video.jpg');
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.video-overlay {
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.6);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.video-overlay p {
+  font-size: 18px;
+  margin-bottom: 15px;
+}
+
+.play-button {
+  font-size: 40px;
+  color: #fff;
+  background: none;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+
+.play-button:hover {
+  transform: scale(1.2);
+}
+
+.button {
+  margin-top: 20px;
+  padding: 10px 20px;
+  font-size: 16px;
+  background-color: #9370DB;
+  color: #fff;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.button:hover {
+  background-color: #7A5CA6;
+}
+/*Page Telechargement*/ 
+.Ensemble-Telechargement {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: auto;
+
+}
+
+/* Section de connexion */
+.Telechargement-section {
+  text-align: center;
+  padding: 20px;
+  background-color: rgba(0, 0, 0, 0.8);
+  border-radius: 15px;
+  max-width: 400px;
+  width: 90%;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+}
+
+/* Texte d'introduction */
+.intro-text {
+  font-size: 22px;
+  margin-bottom: 20px;
+  color: #d4af37;
+}
+.Telechargement-section {
+text-align: center;
+padding: 20px;
+background-color: rgba(0, 0, 0, 0.8);
+border-radius: 15px;
+max-width: 400px;
+width: 100%;
+box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+margin-top: auto;
+}
+
+/* Bouton de téléchargement */
+.download-button {
+  padding: 12px 20px;
+  background-color: #4b8bff;
+  color: #ffffff;
+  font-size: 1.1em;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 20px;
+}
+/*telechargement*/
+.download-button:hover {
+  background-color: #3a6bb7;
+}
+/* page principale */
+/* Section du vaisseau */
+.index-section-du-vaissaux {
+  position: relative;
+  flex: 1;
+  background: url("../Images/World_Herta_Space_Station.png") no-repeat center / cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.overlay {
+  text-align: center;
+  background-color: rgba(0, 0, 0, 0.6);
+  padding: 30px;
+  border-radius: 10px;
+}
+
+.overlay h1 {
+  font-size: 30px; 
+  margin-bottom: 20px; 
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+}
+
+.index-button {
+  padding: 15px 30px; 
+  background-color: rgb(174, 1, 174);
+  color: white;
+  text-decoration: none;
+  border-radius: 30px; 
+  font-size: 30px; 
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans';
+  transition: background-color 0.3s;
+}
+
+.button:hover {
+  background-color: purple;
+}
+.hidden-button {
+right: 10px;             /* Distance depuis le côté droit */
+top: 20px;               /* Ajuste la distance depuis le haut selon le besoin */
+padding: 10px 20px;      /* Espace interne du bouton */
+
+/* Apparence transparente */
+background-color: transparent; /* Arrière-plan transparent */
+color: transparent;             /* Couleur du texte (blanc, par exemple) */
+border: 2px solid transparent;   /* Bordure fine (blanche ici) */
+border-radius: 5px;            /* Bord arrondi */
+}
+/*page connected*/
+.a-propos-connexion {
+  text-align: center;
+  padding: 20px;
+  background-color: rgba(0, 0, 0, 0.8);
+  border-radius: 15px;
+  max-width: 400px;
+  width: 100%;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+  margin-top: 140px;
+}
+/*Page apres connexion */
+a_propos-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 50px 20px;
+  color: #fff;
+  background: rgba(0, 0, 0, 0.7); /* Légère transparence sur fond */
+  border-radius: 20px; /* Arrondi des bords */
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5); /* Ombre élégante */
+  max-width: 800px;
+  margin-top: 200px;/* Centré horizontalement avec marges */
+  backdrop-filter: blur(10px); /* Effet de flou pour une esthétique moderne */
+}
+
+/* Style du titre */
+.a_propos-content h1 {
+  font-size: 36px;
+  font-weight: bold;
+  margin-bottom: 30px;
+  text-shadow: 0 2px 8px rgba(255, 255, 255, 0.8); /* Texte lumineux */
+  font-family: 'Poppins', sans-serif;
+  justify-content: center;
+}
+
+/* Style du bouton */
+.perso-button {
+  display: inline-block;
+  padding: 15px 40px;
+  font-size: 18px;
+  font-weight: bold;
+  text-transform: none;
+  text-decoration: none;
+  color: #fff;
+  background: linear-gradient(135deg, #7f00ff, #e100ff); /* Dégradé violet élégant */
+  border: none;
+  border-radius: 50px; /* Bouton arrondi */
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.5), 0 4px 20px rgba(127, 0, 255, 0.7); /* Ombres élégantes */
+  transition: all 0.3s ease; /* Transition douce */
+}
+
+/* Effet au survol */
+.perso-button:hover {
+  background: linear-gradient(135deg, #e100ff, #7f00ff); /* Inversion des couleurs */
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.6), 0 6px 25px rgba(127, 0, 255, 1); /* Accentuation des ombres */
+  transform: translateY(-3px); /* Léger mouvement vers le haut */
+}
+
+/*page connected*/
+.a-propos-connected {
+  background-color: #000;
+      opacity: 0.8;
+      padding: 10px;
+      border-radius: 10px;
+      max-width: 600px;
+      margin: auto;
+      font-size: 20px;
+      margin-top: 150px;
+      font-family: 'Arial', sans-serif;
+    }
+  
+  .a-propos-connected h1 {
+    font-size: 24px;
+    font-weight: bold;
+    color: #fff;
+    margin-bottom: 25px;
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.8), 0 0 15px rgba(255, 255, 255, 0.3); /* Effet lumineux accentué */
+  }
+  
+  .personnalise-button {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 15px 40px;
+      font-size: 18px;
+      font-weight: bold;
+      text-transform: none;
+      text-decoration: none;
+      color: #fff;
+      background: linear-gradient(135deg, #7f00ff, #e100ff); /* Dégradé violet élégant */
+      border: none; /* Supprime les bordures visibles */
+      border-radius: 50px; /* Bouton arrondi */
+      box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.4), 0px 2px 15px rgba(127, 0, 255, 0.6); /* Ombres douces */
+      position: relative;
+      text-align: center;
+  }
+  /* Style pour le texte du bouton */
+  .personnalise-button span {
+      font-family: 'Poppins', sans-serif; /* Police moderne et esthétique */
+      font-weight: 600;
+      letter-spacing: 1px; /* Espacement des lettres pour un effet premium */
+      color: #fff;
+  }
+  /*apres la connection*/
+  .features-section {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 40px 20px;
+  }
+  
+  .feature-card {
+    background: rgba(255, 255, 255, 0.1);
+    color: #fff; 
+    padding: 20px;
+    border-radius: 15px;
+    width: 300px;
+    text-align: center;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.5);
+    transition: transform 0.3s ease;
+  }
+  
+  .feature-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.7);
+  }
+  
+  .feature-card h3 {
+    font-size: 22px;
+    margin-bottom: 15px;
+    color: #a0d2ff;
+  }
+  
+  .feature-card p {
+    font-size: 16px;
+    line-height: 1.5;
+  }
+  
+  .a-propos-connected h1 {
+    font-size: 24px;
+    font-weight: bold;
+    color: #fff;
+    margin-bottom: 25px;
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.8), 0 0 15px rgba(255, 255, 255, 0.3);
+  } 
+  /* Feedback Section */
+  .container-feedback {
+    display: flex; 
+    align-items: center;
+    justify-content: center;
+}
+  .feedback { 
+   margin-top: 150px;
+   display: flex;
+   text-align: center;
+   padding: 20px;
+   background-color: rgba(0, 0, 0, 0.8);
+   border-radius: 15px;
+   max-width: 400px;
+   width: 100%;
+   box-shadow: linear-gradient(45deg, #6a11cb, #2575fc);
+   align-content: flex-end;
+   justify-content: center;
+   flex-wrap: wrap;
+   align-items: center;
+   flex-direction: column;
+}
+
+.feedback-form textarea {
+  width: 100%;
+  height: 100px;
+  margin: 15px 0;
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+  font-size: 16px;
+}
+
+.feedback-form textarea:focus {
+  outline: none;
+  box-shadow: 0 0 8px rgba(255, 255, 255, 0.8);
+}
+
+.submit-button {
+  padding: 10px 20px;
+  font-size: 16px;
+  color: #fff;
+  background: linear-gradient(45deg, #6a11cb, #2575fc);
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.submit-button:hover {
+  background: #2575fc;
+}
+
+.feedback .note {
+  font-size: 14px;
+  margin-top: 10px;
+  opacity: 0.8;
+}
+
+/* Custom Profile Section */
+.Envoyer{
+  padding: 10px 20px;
+  font-size: 16px;
+  background: linear-gradient(45deg, #6a11cb, #2575fc);
+  color: #fff;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.custom-profile {
+  display: flex;                         /* Flexbox pour disposer les éléments */
+  flex-direction: column;                /* Organise les éléments en colonne */
+  align-items: center;                   /* Centre horizontalement les éléments */
+  text-align: center;                    /* Centrer le texte à l'intérieur de l'élément */
+  padding: 20px;                         /* Espacement interne */
+  background-color: rgba(0, 0, 0, 0.8);  /* Couleur de fond semi-transparente */
+  border-radius: 15px;                   /* Bordures arrondies */
+  max-width: 400px;                      /* Largeur maximale de l'élément */
+  width: 100%;                           /* Prend toute la largeur disponible */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5); /* Ombre douce */
+  margin-top: 170px;                     /* Espacement par rapport au haut */
+  margin-left: auto;                     /* Centre horizontalement */
+  margin-right: auto;                    /* Centre horizontalement */
+  flex-wrap: nowrap; 
+}
+
+
+.custom-profile h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.custom-profile-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.custom-profile-form label {
+  margin: 10px 0 5px;
+  font-weight: bold;
+  color: #333;
+}
+
+.custom-profile-form input {
+  padding: 10px;
+  font-size: 16px;
+  border-radius: 5px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+}
+
+.save-button {
+  padding: 10px 20px;
+  font-size: 16px;
+  background: linear-gradient(45deg, #6a11cb, #2575fc);
+  color: #fff;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.save-button:hover {
+  background: #2575fc;
+}
+
+
+
+
+
+
+
+
+
+
+
+textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+
+/* Styles pour la confirmation */
+.confirmation-message {
+  display: none; /* Cacher le message de confirmation au début */
+  background-color: #d4edda;
+  color: #155724;
+  padding: 15px;
+  margin-top: 20px;
+  border-radius: 5px;
+  border: 1px solid #c3e6cb;
+  font-weight: bold;
+  animation: fadeIn 1s ease-in-out;
+}
+
+/* Animation pour faire apparaître le message de confirmation */
+@keyframes fadeIn {
+  from {
+      opacity: 0;
+  }
+  to {
+      opacity: 1;
+  }
+}
+
+/* Styles pour afficher le message de confirmation après soumission */
+.feedback-form:valid + .confirmation-message {
+  display: block;
+}
+    /*certifiat*/
+  footer {
+    width: 100%;
+    padding: 10px;
+    text-align: center;
+    justify-content: center;
+    position: relative;
+    background-color: rgba(0, 0, 0, 0.8);
+    color: #fff;
+    margin-top: auto;
+    
+  }
+  
+  
+

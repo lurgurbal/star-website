@@ -1,0 +1,213 @@
+/* Corps de la page */
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans';
+    background-color: #0d0d0d;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    min-height: 800px;
+    margin-top: 80px;
+    background: url("../Images/ciel bleu.jpg") no-repeat center / cover;
+    overflow: hidden; 
+}
+
+/* Barre de navigation */
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 40px;
+}
+
+header {
+    width: 100%;
+    height: auto;
+    background-color: rgba(0, 0, 0, 0.8); /* Semi-transparent */
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000; /* Assure que la barre reste au-dessus des autres éléments */
+    padding: 15px 40px;
+}
+
+/* Logo */
+.logo-vaisseaux {
+    width: 100px;
+    height: 100px;
+}
+
+/* Liens de navigation */
+.nav-links {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    list-style: none;
+    flex: 1;
+}
+
+/* Style des liens */
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-size: 30px;
+    font-family: inherit;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #4b8bff;
+}
+
+.account {
+    width: 35px;
+    height: 35px;
+    gap: 10px;
+}
+
+/* Section de connexion */
+.Ensemble-connection {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-grow: 1;
+    margin-top: 50px;
+}
+
+/* Style de la section de connexion */
+.inscription-section {
+    text-align: center;
+    padding: 20px;
+    background-color: rgba(0, 0, 0, 0.8);
+    border-radius: 15px;
+    max-width: 400px;
+    width: 100%;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+    margin-top: 130px;
+}
+
+/* Style du texte d'introduction */
+.intro-text {
+    font-size: 23px;
+    margin-bottom: 20px;
+    color: #d4af37; /* Couleur dorée */
+}
+
+/* Style des champs de texte */
+.Incription-box input[type="text"],
+.Incription-box input[type="password"],
+.Incription-box input[type="email"] {
+    width: 90%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #444;
+    border-radius: 8px;
+    background-color: #333;
+    color: #ffffff;
+    font-size: 1em;
+    outline: none;
+}
+
+/* Bouton de vérification */
+.verification-box {
+    display: flex;
+    gap: 10px;
+}
+
+.send-code {
+    padding: 12px;
+    background-color: #ffae42;
+    color: #2c2c2c;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.send-code:hover {
+    background-color: #ff9800;
+}
+
+/* Style du bouton de connexion */
+.connexion-box .connexion-button,
+.submit-button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 15px;
+    background-color: #8c52ff;
+    color: #ffffff;
+    font-size: 1.1em;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.inscription-section .connexion-button:hover,
+.submit-button:hover {
+    background-color: #7239d1;
+}
+
+/* Checkbox */
+.checkbox-container {
+    text-align: left;
+    font-size: 0.9em;
+    color: #ccc;
+    margin-top: 10px;
+}
+
+.checkbox-container label {
+    display: block;
+    margin-top: 5px;
+}
+
+.checkbox-container a {
+    color: #ffae42;
+    text-decoration: none;
+}
+
+.checkbox-container a:hover {
+    text-decoration: underline;
+}
+
+/* Connexion sociale */
+.social-login {
+    margin-top: 20px;
+    color: #bbb;
+    font-size: 0.9em;
+}
+
+.social-login span {
+    display: block;
+    margin-bottom: 10px;
+}
+
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.social-icons img {
+    width: 30px;
+    height: 30px;
+    cursor: pointer;
+    filter: brightness(0) invert(1);
+}
+
+.social-icons img:hover {
+    filter: brightness(0.8) invert(1);
+}
+
+/* Footer */
+footer {
+    width: 100%;
+    padding: 10px;
+    text-align: center;
+    justify-content: center;
+    position: relative;
+    background-color: rgba(0, 0, 0, 0.8);
+    color: #fff;
+    margin-top: 20PX;
+}

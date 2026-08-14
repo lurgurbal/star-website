@@ -1,0 +1,141 @@
+/* Corps de la page */
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans';
+  background-color: #0d0d0d;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  min-height: 800px;
+  background: url("../Images/ciel bleu.jpg") no-repeat center / cover;
+  overflow: hidden; 
+}
+
+/* Barre de navigation */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 40px;
+}
+
+header {
+  width: 100%;
+  height: auto;
+  background-color: rgba(0, 0, 0, 0.8);
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  padding: 15px 40px;
+}
+
+/* Logo */
+.logo-vaisseaux {
+  width: 100px;
+  height: 100px;
+}
+
+/* Liens de navigation */
+.nav-links {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  list-style: none;
+  flex: 1;
+}
+
+/* Style des liens */
+.nav-links a {
+  text-decoration: none;
+  color: white;
+  font-size: 30px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans';
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #4b8bff;
+}
+
+.account {
+  width: 35px;
+  height: 35px;
+  gap: 10px;
+}
+
+/* Section Actualité */
+.Actualité-section {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.Actualité-section h2 {
+  font-size: 36px;
+  margin-bottom: 20px;
+  margin-top: 150px;
+  color: #f8d210;
+}
+
+.carte-actualite h3 {
+  font-size: 24px; /* Taille de police plus grande pour le titre */
+  color: #f8d210; /* Couleur*/
+  margin: 10px 0; /* Marges autour du titre */
+}
+
+.cartes-actualites {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.carte-actualite {
+  background-color: #000000;
+  border-radius: 12px;
+  padding: 15px;
+  width: 300px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  text-align: center;
+  border: 2px solid rgb(28, 21, 41); /* Bordure colorée */
+  margin-top: 50px;
+}
+
+.carte-actualite:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.5);
+}
+
+.carte-actualite img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.carte-actualite p {
+  font-size: 16px;
+  margin-top: 10px;
+  color: #e6e6e6;
+}
+
+/* Pied de page */
+footer {
+  background-color: #1a1a2e;
+  text-align: center;
+  padding: 20px 0;
+  font-size: 14px;
+  color: #bdbdbd;
+}
+
+/* certifiat */
+footer {
+  width: 100%;
+  padding: 10px;
+  text-align: center;
+  justify-content: center;
+  position: relative;
+  background-color: rgba(0, 0, 0, 0.8);
+  color: #fff;
+  margin-top: 50px;
+}
